@@ -30,7 +30,7 @@
  [my pixels got posted gasp!](https://mypixelsspotted.straw.page/)
 
 
-<img width="20" height="20" alt="tumblr_5997bb9ecc99bf8714b6ac5bec3617c5_a47d2c81_75" src="https://github.com/user-attachments/assets/411b22ac-9775-4942-9c2e-26c6f8ac5df8" />
+<img width="534" height="54" alt="tumblr_1acd24463734b3990aac6f884d49b33d_882afd2a_540" src="https://github.com/user-attachments/assets/ad91fa80-f4da-4dfa-aac6-9d6920c6d18f" />
 
 
 
