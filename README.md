@@ -29,7 +29,6 @@
 
  [my pixels got posted gasp!](https://mypixelsspotted.straw.page/)
 
- [sign my tree ♡](https://decomytree.net/t/pLADvX)
 
 
 <img width="534" height="54" alt="tumblr_1acd24463734b3990aac6f884d49b33d_882afd2a_540" src="https://github.com/user-attachments/assets/ad91fa80-f4da-4dfa-aac6-9d6920c6d18f" />
