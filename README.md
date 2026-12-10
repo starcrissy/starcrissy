@@ -27,7 +27,6 @@
  
 
 
- [my pixels got posted gasp!](https://mypixelsspotted.straw.page/)
 
  [sign my tree ♡](https://colormytree.me/2026/01KBADJ1FMJJ6VEY3PQB2HJ9N6)
 
