@@ -14,9 +14,10 @@
 
 
 
-𝓼𝗂𝗀𝗇 𝓪𝗍𝖺 .ᐟ 𝗰𝗵𝗲𝗰𝗸 𝗺𝘆 𝗹𝗶𝗻𝗸𝘀 𝗯𝗲𝗳𝗼𝗿𝗲 𝗶𝗻𝘁𝗲𝗿𝗮𝗰𝘁𝗶𝗻𝗴
+𝓼𝗂𝗀𝗇 𝓪𝗍𝖺 .ᐟ 𝗰𝗵𝗲𝗰𝗸 𝗺𝘆 𝗹𝗶𝘀𝘁 𝗯𝗲𝗳𝗼𝗿𝗲 𝗶𝗻𝘁𝗲𝗿𝗮𝗰𝘁𝗶𝗻𝗴
 
 
+<img width="51" height="52" alt="tumblr_5e28ecbcabf823a0ea15c568ab5c414f_dcf07cbf_75" src="https://github.com/user-attachments/assets/9aeb181a-a31b-4a72-b559-7a7c9bec9f8b" />
 
 
 
